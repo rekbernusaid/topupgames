@@ -110,8 +110,8 @@ setInterval(() => {
 // ==============================
 // CONFIG
 // ==============================
-const BIN_ID = "69c5c31ac3097a1dd5641a85";
-const API_KEY = "$2a$10$S7Gp4Pzo2zHlkUfdVex9ku2hW188/ABDbNCjES1mQKzKS20VhFKJi";
+const BIN_ID = "6afecff2ac6210605a94801b";
+const API_KEY = "$2a$10$TnNXqJojWhnDgjSONmWuhe10Eyb/30PaWpi4m8vgovDYIvdmsFiGa";
 
 // ==============================
 // FETCH GAME
